@@ -1,6 +1,7 @@
 
 
-![Renato JC Alpalhão - Professional Banner](./banner.png)
+![Renato JC Alpalhão - Professional Banner](./Banner.png)
+
 
 
 ---
