@@ -1,7 +1,7 @@
 
-# Renato JC Alpalhão
 
-### Software Development | Data Analytics | Business Intelligence
+![Renato JC Alpalhão - Professional Banner](./banner.png)
+
 
 ---
 
